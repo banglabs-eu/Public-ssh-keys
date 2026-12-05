@@ -1,5 +1,5 @@
-Host hal 
-        Hostname 192.168.0.42
+Host hetzner-hal1 
+        Hostname 100.106.246.59
         user adam
-        port 22
+        port 2222
         IdentityFile ~/.ssh/id_ed25519
